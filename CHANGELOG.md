@@ -1,3 +1,7 @@
+### 2.6.12: 2026-12-03
+
+* Drop ManageWP Worker from new projects, Ref: DEV-1196
+
 ### 2.6.11: 2026-11-16
 
 * Install dude-wordpress-upkeep in new projects, Ref: DEV-662

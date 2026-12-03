@@ -75,7 +75,6 @@
     "digitoimistodude/so-clean-up-wp-seo": "dev-develop",
     "wpackagist-plugin/simple-history": "*",
     "wpackagist-plugin/mailgun": "*",
-    "wpackagist-plugin/worker": "*",
     "wpackagist-plugin/disable-media-pages": "*",
     "wpackagist-plugin/wordpress-seo": "*",
     "devgeniem/wp-sanitize-accented-uploads": "*",
