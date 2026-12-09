@@ -1,3 +1,7 @@
+### 2.6.13: 2026-12-09
+
+* Bump WordPress to 7.2
+
 ### 2.6.12: 2026-12-03
 
 * Drop ManageWP Worker from new projects, Ref: DEV-1196
